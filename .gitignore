@@ -1,5 +1,7 @@
 # file types
 .Rhistory
+# generated data (phoible.csv is committed zipped, as phoible.csv.zip)
+data/phoible.csv
 # pixi environments
 .pixi/*
 !.pixi/config.toml
