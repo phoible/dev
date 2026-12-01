@@ -36,6 +36,7 @@ ph_path <- file.path(data_dir, "PH", "phoible_inventories.tsv")
 uz_path <- file.path(data_dir, "PH", "UZ_inventories.tsv")
 gm_afr_path <- file.path(data_dir, "PH", "gm-afr-inventories.tsv")
 gm_sea_path <- file.path(data_dir, "PH", "gm-sea-inventories.tsv")
+misc_path <- file.path(data_dir, "PH", "ph_misc_inventories.tsv")
 aa_path <- file.path(data_dir, "AA", "AA_inventories.tsv")
 spa_path <- file.path(data_dir, "SPA", "SPA_Phones.tsv")
 spa_ipa_path <- file.path(data_dir, "SPA", "SPA_IPA_correspondences.tsv")
@@ -108,6 +109,19 @@ gm_data <- parse_sparse(gm_raw, id_col="InventoryID", fill_cols="FileNames")
 ## clean up
 gm_data <- validate_data(gm_data, "ph", debug=debug)
 if (!debug) rm(gm_raw, gm_afr_raw, gm_sea_raw)
+
+## ph_misc has only first cell filled in several columns, same as GM. Unlike
+## GM, it gives each allophone its own row with a blank Phoneme, so Phoneme
+## itself needs forward-filling too (collapse_allophones() merges those rows
+## back together later). Glottocode is taken from mappings, so we can drop it here.
+cat("processing ph_misc\n")
+misc_raw <- read.delim(misc_path, na.strings="", blank.lines.skip=TRUE)
+misc_raw$Glottocode <- NULL
+sparse_cols <- c("LanguageName", "SpecificDialect", "Phoneme", "FileNames")
+misc_data <- parse_sparse(misc_raw, id_col="InventoryID", fill_cols=sparse_cols)
+## clean up
+misc_data <- validate_data(misc_data, "ph", debug=debug)
+if (!debug) rm(misc_raw)
 
 ## AA has blank lines between languages; InventoryID is sparse and unique; all
 ## other columns are dense.
@@ -233,7 +247,8 @@ if (!debug) rm(saphon_raw, saphon_ipa)
 
 ## combine into one data frame
 data_sources_list <- list(ph_data, aa_data, spa_data, upsid_data, ra_data,
-                          gm_data, saphon_data, uz_data, ea_data, er_data)
+                          gm_data, saphon_data, uz_data, ea_data, er_data,
+                          misc_data)
 all_data <- do.call(rbind, data_sources_list)
 
 ## drop retired inventories, listed in InventoryID-Retired.csv

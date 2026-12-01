@@ -10,6 +10,8 @@ The inventory data in [gm-afr-inventories.tsv](gm-afr-inventories.tsv) and [gm-s
 
 The inventory data in [UZ_inventories.tsv](UZ_inventories.tsv) were added by members of the Department of Comparative Linguistics at the University of Zurich.
 
+The inventory data in [ph_misc_inventories.tsv](ph_misc_inventories.tsv) were added individually, one or a few languages at a time, by various contributors. Mako, Abun, Looma, Gumer, and the Donno So, Najamba, Bunoge, Nanga, Toro So (Yorno So), Ben Tey, Dogul Dom, Penange, and Togo Kan varieties of Dogon were added by Brynna Kilcline. Venetian (Talian dialect) and Mojeño Trinitario were added by Alessio Tosolini. See each inventory's own citation in [InventoryID-Bibtex.csv](../../mappings/InventoryID-Bibtex.csv) and [phoible-references.bib](../../mappings/phoible-references.bib) for its original source.
+
 All data in `PH` adhere to the [phoible conventions](https://phoible.org/conventions) and [Unicode IPA](http://langsci-press.org/catalog/book/176). For more information, see the [phoible FAQ](https://phoible.org/faq).
 
 We have also collected for each citation a BibTeX reference, available in the [phoible-references.bib](../../mappings/phoible-references.bib) file. See the [InventoryID-Bibtex.csv](../../mappings/InventoryID-Bibtex.csv) mapping file for details.
