@@ -28,8 +28,13 @@ test_that("ISO codes are valid", {
 
     ## load official ISO table
     iso_url <- "http://www-01.sil.org/iso639-3/iso-639-3.tab"
-    iso_table <- readr::read_tsv(iso_url, col_types=default_char_cols,
-                                 trim_ws=FALSE)
+    for (try in 1:3) {
+        iso_table <- tryCatch(readr::read_tsv(iso_url, col_types=default_char_cols, trim_ws=FALSE),
+                              error=function(e) e)
+        if (!inherits(iso_table, "error")) break
+        if (try < 3) Sys.sleep(5)
+    }
+    if (inherits(iso_table, "error")) stop(iso_table)
     iso_valid <- pull(iso_table, Id)
 
     ## list exceptions (invalid isocodes that we don't consider errors)
@@ -126,7 +131,13 @@ test_that("ISO codes are valid", {
 test_that("glottocodes are valid", {
     ## load glottolog
     glotto_url <- "https://github.com/glottolog/glottolog-cldf/blob/master/cldf/languages.csv?raw=true"
-    glotto_table <- readr::read_csv(glotto_url, col_types=default_char_cols)
+    for (try in 1:3) {
+        glotto_table <- tryCatch(readr::read_csv(glotto_url, col_types=default_char_cols),
+                                 error=function(e) e)
+        if (!inherits(glotto_table, "error")) break
+        if (try < 3) Sys.sleep(5)
+    }
+    if (inherits(glotto_table, "error")) stop(glotto_table)
     glotto_valid <- pull(glotto_table, ID)
     iso_valid_map <- pull(glotto_table, ISO639P3code)
 
