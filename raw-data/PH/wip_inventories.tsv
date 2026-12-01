@@ -1,5 +1,5 @@
 InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	ExplanationOfAllophones	Notes	FileNames
-3309	maco1239	Mako		i		i			roseslabrada2015mako.pdf
+p75fd4	maco1239	Mako		i		i			roseslabrada2015mako.pdf
 						ĩ	"Oral vowels can undergo nasalization... Nasality in this instance could be argued to be a suprasegmental feature that serves to mark the plural of certain nouns."		
 				e		e			
 						ẽ	"Oral vowels can undergo nasalization... Nasality in this instance could be argued to be a suprasegmental feature that serves to mark the plural of certain nouns."		
@@ -54,7 +54,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				w		w			
 				ˀw		ˀw			
 									
-3310	abun1252	Abun	Ye	p		p			berry1999abun.pdf
+p1434b	abun1252	Abun	Ye	p		p			berry1999abun.pdf
 				b		b			
 				t		t			
 				d		d			
@@ -92,7 +92,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 						˧˩	"where a high/rising tone precedes a low tone, the low tone begins with a downward pitch, that is, it appears to be like a falling tone, but not falling as much as a true falling tone"		
 				˥˩		˥˩			
 									
-3311	loma1260	Looma	Woi-Balagha	i		i			45mishchenko.pdf
+pb26c2	loma1260	Looma	Woi-Balagha	i		i			45mishchenko.pdf
 				e		e			
 				ɛ		ɛ			
 				a		a			
@@ -131,7 +131,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˦		˦			
 				˨		˨			
 									
-3312	donn1239	Donno So Dogon	Wendegele	pʰ	"Voiceless stops occur stem-initially... They do not occur medially or finally in native Dogon vocabulary."	pʰ			heath2016donnoso.pdf
+p50a39	donn1239	Donno So Dogon	Wendegele	pʰ	"Voiceless stops occur stem-initially... They do not occur medially or finally in native Dogon vocabulary."	pʰ			heath2016donnoso.pdf
 				b		b			
 				m		m			
 				<f>	"f is not present in native Dogon vocabulary, and is replaced by p in well-integrated loanwords"	<f>			
@@ -193,7 +193,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˩˥	"Contour tones <HL>, <LH>, and <LHL> are confined to monosyllabic words and to word-final heavy (bi- or trimoraic) syllables."	˩˥			
 				<˧˦˧>	"Contour tones <HL>, <LH>, and <LHL> are confined to monosyllabic words and to word-final heavy (bi- or trimoraic) syllables."	<˧˦˧>			
 									
-3313	nadj1238	Najamba Dogon		pʰ	"Voiceless obstruents occur chiefly in stem-initial position."	pʰ			heath2017najamba.pdf
+peedb0	nadj1238	Najamba Dogon		pʰ	"Voiceless obstruents occur chiefly in stem-initial position."	pʰ			heath2017najamba.pdf
 				b		b			
 				m		m			
 				<f>	"f occurs in a few regional terms probably borrowed from other languages"	<f>			
@@ -247,7 +247,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 						˦	"Many nouns, adjectives, and verbs end in a long <LH>-toned vowel. Before particles or other words beginning with an H-tone (except over a pause or similar prosodic break), this rising tone is raised (or leveled) to a flat H-tone. Monosyllabic words... are unaffected, and retain their contour tones."		
 				<˧˦˧>		<˧˦˧>			
 									
-3314	buno1241	Bunoge Dogon		pʰ		pʰ			heath2017bunoge.pdf
+p8d127	buno1241	Bunoge Dogon		pʰ		pʰ			heath2017bunoge.pdf
 				b		b			
 				m		m			
 				<f>	"f is rare and confined to loanwords."	<f>			
@@ -299,7 +299,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˦		˦			
 				˨		˨			
 									
-3315	nang1261	Nanga Dogon	Anda	pʰ		pʰ			heath2016nanga.pdf
+p2b49e	nang1261	Nanga Dogon	Anda	pʰ		pʰ			heath2016nanga.pdf
 				b		b			
 				m		m			
 						mm͊	"The m in several of these words is optionally (or dialectally) pronounced with a brief oral release"		
@@ -373,7 +373,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˨		˨			
 				˥˩		˥˩			
 									
-3316	gume1239	Gumer		<p>	"There are occasional loans with p (especially word-initially)"	<p>			vollmin2017gumer.pdf
+pc9815	gume1239	Gumer		<p>	"There are occasional loans with p (especially word-initially)"	<p>			vollmin2017gumer.pdf
 				pː		pː			
 				b		b			
 				bː		bː			
@@ -478,7 +478,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				<ɔ>		<ɔ>			
 						<ɔ̃>	"a vowel can become nasalized when it is followed by /n/+C"		
 									
-3317	yorn1234	Toro So Dogon	Yorno So	pʰ	"Voiceless obstruents occur chiefly in stem-initial position."	pʰ			heath2017yornoso.pdf
+p67b8c	yorn1234	Toro So Dogon	Yorno So	pʰ	"Voiceless obstruents occur chiefly in stem-initial position."	pʰ			heath2017yornoso.pdf
 				b		b			
 						m	"b→m before nasal... The only synchronically transparent example of this is jɔ̀bɔ́ ‘run’, causative jɔ̌m-nɔ́ ‘drive (vehicle)’"		
 				m		m			
@@ -540,7 +540,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˦		˦			
 				˨		˨			
 									
-3318	bent1238	Ben Tey Dogon		pʰ		pʰ			heath2015bentey.pdf
+p05f03	bent1238	Ben Tey Dogon		pʰ		pʰ			heath2015bentey.pdf
 				b		b			
 				m		m			
 				<f>	"f is not a full-fledged consonant, and a borrowed word containing it may show p."	<f>			
@@ -624,7 +624,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				<˩˥>	"Contour-toned syllables usually have at least two moras... Exceptions are Cv̌ verb stems"	<˩˥>			
 						˦	"Another type of final <LH>-to-H raising affects final rising-toned long vowels in nonmonosyllabic stems that are followed by a word beginning in an H-tone... The raising seems to be most consistent before monosyllabic postpositions... and similar clitic-like elements, but it is at least optional in some other combinations."		
 									
-3319	dogu1235	Dogul Dom Dogon	Koundiala	pʰ	"Voiceless obstruents are rare intervocalically"	pʰ			heath2016doguldom.pdf
+pa427a	dogu1235	Dogul Dom Dogon	Koundiala	pʰ	"Voiceless obstruents are rare intervocalically"	pʰ			heath2016doguldom.pdf
 				b		b			
 				m		m			
 						ŋ	"word-final nasals generally merge as ŋ"		
@@ -693,7 +693,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				˦	"each stem has one lexical H-tone, expressed on one entire syllable or on one syllable-final mora"	˦			
 				˨		˨			
 									
-3320	pena1270	Penange Dogon		pʰ		pʰ			heath2016penange.pdf
+p425f1	pena1270	Penange Dogon		pʰ		pʰ			heath2016penange.pdf
 				b		b			
 				m		m			
 						m̩	"Postpausally, the nasal is syllabic and can therefore bear its own pitch, but it is not clear that this is distinctive (i.e. phonological tone)."		
@@ -758,7 +758,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 						˦	"A final <HL>-toned syllable that is followed by a tightly-phrased L-toned particle or modifier often merges its L-tone element with the L-tone of the particle and therefore surfaces with just the H-tone."		
 				<˩˥>	"An <LH>-toned monomoraic Cv̌ syllable is very rare."	<˩˥>			
 									
-3321	togo1254	Togo Kan Dogon	Koporo-Pe	p	"obstruents... occur predominantly in stem-initial position"	p			heath2015togokan
+pe0968	togo1254	Togo Kan Dogon	Koporo-Pe	p	"obstruents... occur predominantly in stem-initial position"	p			heath2015togokan
 				b	"obstruents... occur predominantly in stem-initial position"	b			
 				m		m			
 				<f>	"occurs in a few Fulfulde and French loanwords"	<f>			
@@ -817,7 +817,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 						˦	"Nonfinal Cv syllables within a word cannot carry a contour tone.... [T]he simplification is from either Cv̂ or Cv̌ to Cv́."		
 				˩˥		˩˥			
 						˦	"[T]he simplification is from either Cv̂ or Cv̌ to Cv́.... [F]or <LH> tones the disallowed position is not 'nonfinal' but 'medial'"		
-3322	tali1266	Venetian	Talian	p		p			guzzo2022talian
+p7ecdf	tali1266	Venetian	Talian	p		p			guzzo2022talian
 				t		t			
 				d		d			
 				k		k			
@@ -849,7 +849,7 @@ InventoryID	Glottocode	LanguageName	SpecificDialect	Phoneme	Comments	Allophones	
 				o	"word-final unstressed /o/ may be variably deleted","the pairs /ɛ e/ and /ɔ o/ are contrastive only in stressed position"	o		"[O]bservations suggest that [Vo] diphthongs are VV sequences where the second vowel is diphthongized"	
 						u	"Stressed upper mid vowels /e o/ raise to /i u/ when there is an unstressed final /i/"		
 				u		u			
-3323	trin1274	Mojeño	Trinitario	p		p			rose2021mojenotrinitario.pdf
+p1d056	trin1274	Mojeño	Trinitario	p		p			rose2021mojenotrinitario.pdf
 				pʲ		pʲ			
 				t		t			
 				c		c			

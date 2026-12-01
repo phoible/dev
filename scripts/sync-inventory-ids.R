@@ -28,7 +28,9 @@ sparse_sources <- list(
     GM_SEA=list(path=file.path("..", "raw-data", "PH", "gm-sea-inventories.tsv"),
                 nonblank_col="LanguageCode", id_cols=id_cols),
     SPA=list(path=file.path("..", "raw-data", "SPA", "SPA_Phones.tsv"),
-             nonblank_col="spaLangNum", id_cols=c("spaLangNum", "LanguageName"))
+             nonblank_col="spaLangNum", id_cols=c("spaLangNum", "LanguageName")),
+    WIP=list(path=file.path("..", "raw-data", "PH", "wip_inventories.tsv"),
+             nonblank_col="Glottocode", id_cols=id_cols)
 )
 
 for (name in names(sparse_sources)) {
