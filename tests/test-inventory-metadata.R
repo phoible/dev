@@ -13,6 +13,17 @@
 library(dplyr, warn.conflicts=FALSE)
 library(testthat, warn.conflicts=FALSE)
 
+## retries a function f() up to tries times, with delay seconds between attempts.
+## If f() fails all tries, the last error is thrown.
+retry <- function(f, tries=3, delay=5) {
+    for (i in seq_len(tries)) {
+        result <- tryCatch(f(), error=function(e) e)
+        if (!inherits(result, "error")) return(result)
+        if (i < tries) Sys.sleep(delay)
+    }
+    stop(result)
+}
+
 context("Inventory metadata")
 
 ## load PHOIBLE data
@@ -28,13 +39,7 @@ test_that("ISO codes are valid", {
 
     ## load official ISO table
     iso_url <- "http://www-01.sil.org/iso639-3/iso-639-3.tab"
-    for (try in 1:3) {
-        iso_table <- tryCatch(readr::read_tsv(iso_url, col_types=default_char_cols, trim_ws=FALSE),
-                              error=function(e) e)
-        if (!inherits(iso_table, "error")) break
-        if (try < 3) Sys.sleep(5)
-    }
-    if (inherits(iso_table, "error")) stop(iso_table)
+    iso_table <- retry(function() readr::read_tsv(iso_url, col_types=default_char_cols, trim_ws=FALSE))
     iso_valid <- pull(iso_table, Id)
 
     ## list exceptions (invalid isocodes that we don't consider errors)
@@ -131,13 +136,7 @@ test_that("ISO codes are valid", {
 test_that("glottocodes are valid", {
     ## load glottolog
     glotto_url <- "https://github.com/glottolog/glottolog-cldf/blob/master/cldf/languages.csv?raw=true"
-    for (try in 1:3) {
-        glotto_table <- tryCatch(readr::read_csv(glotto_url, col_types=default_char_cols),
-                                 error=function(e) e)
-        if (!inherits(glotto_table, "error")) break
-        if (try < 3) Sys.sleep(5)
-    }
-    if (inherits(glotto_table, "error")) stop(glotto_table)
+    glotto_table <- retry(function() readr::read_csv(glotto_url, col_types=default_char_cols))
     glotto_valid <- pull(glotto_table, ID)
     iso_valid_map <- pull(glotto_table, ISO639P3code)
 
