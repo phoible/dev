@@ -1,0 +1,44 @@
+name: CSV diff
+
+# Unzips the data file at the PR's base and head commits and uploads a
+# readable diff as a downloadable artifact.
+
+on:
+  pull_request:
+    branches: [ master ]
+    paths: ["data/*.zip"]
+
+permissions:
+  contents: read
+
+env:
+  ZIP: data/phoible.csv.zip
+
+jobs:
+  diff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Extract both versions and diff
+        env:
+          OLD: ${{ github.event.pull_request.base.sha }}
+          NEW: ${{ github.event.pull_request.head.sha }}
+        run: |
+          mkdir -p old new
+          git show "$OLD:$ZIP" > old.zip || touch old.zip
+          git show "$NEW:$ZIP" > new.zip
+          unzip -o -q old.zip -d old || true
+          unzip -o -q new.zip -d new
+          OUT="data-changes-pr-${{ github.event.pull_request.number }}.diff"
+          echo "OUT=$OUT" >> $GITHUB_ENV
+          # Row-level unified diff (CSV lines are rows)
+          git diff --no-index --no-color old new > "$OUT" || true
+
+      - name: Upload full diff as artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ env.OUT }}
+          path: ${{ env.OUT }}
