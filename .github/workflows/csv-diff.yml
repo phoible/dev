@@ -36,6 +36,14 @@ jobs:
           echo "OUT=$OUT" >> $GITHUB_ENV
           # Row-level unified diff (CSV lines are rows)
           git diff --no-index --no-color old new > "$OUT" || true
+          {
+            echo "### Data changes ($OLD → $NEW)"
+            echo
+            echo '```diff'
+            # Job summaries are capped at 1 MiB; full diff is in the artifact
+            head -c 900000 "$OUT"
+            echo '```'
+          } >> $GITHUB_STEP_SUMMARY
 
       - name: Upload full diff as artifact
         uses: actions/upload-artifact@v7
