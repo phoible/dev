@@ -40,7 +40,10 @@ jobs:
           REMOVED=$(grep -c '^-[^-]' "$OUT" || true)
           {
             echo "### Data changes ($OLD → $NEW)"
-            echo "Rows added: **$ADDED**, rows removed: **$REMOVED**"
+            echo '```diff'
+            echo "+ $ADDED rows added"
+            echo "- $REMOVED rows removed"
+            echo '```'
             echo
             echo '```diff'
             # Job summaries are capped at 1 MiB; full diff is in the artifact
